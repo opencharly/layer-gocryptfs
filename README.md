@@ -51,7 +51,7 @@ for rootless podman with `--userns=keep-id`); gocryptfs auto-enables
 ## Layout
 
 - `charly.yml` — the `gocryptfs:` candy entity: the package and the `check:` steps.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
